@@ -24,8 +24,8 @@
       header p{margin-left:20px;}
       /* ナビゲーション　CSS */
       nav{
-         padding-top:7px;
-         padding-bottom:5px;
+         padding-top:5px;
+         padding-bottom:10px;
          overflow:hidden;
          background-color:burlywood;
       }
