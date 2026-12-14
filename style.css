@@ -3,11 +3,11 @@
 body{
   font-family:"Yu Gothic",YuGothic,"MS Pゴシック",Meiryo;
   font-size:16px;
-  background-image:url(../images/gold_back.lpg);
+  background-image:url(images/gold_back.lpg);
   background-repeat:repeat-y;
 }
 /* リセット　CSS */
-h1,h2,h3,4h,p,ul,ui{
+h1,h2,h3,h4,p,ul,ui{
     margin:0;
     padding:0;
       }
