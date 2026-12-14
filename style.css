@@ -6,3 +6,15 @@ body{
   background-image:url(../images/gold_back.lpg);
   background-repeat:repeat-y;
 }
+/* リセット　CSS */
+h1,h2,h3,4h,p,ul,ui{
+    margin:0;
+    padding:0;
+      }
+/* ヘッダーCSS */
+header{
+width:980px;
+color:brown;
+background-color:bisque;
+overflow:hidden;
+}
