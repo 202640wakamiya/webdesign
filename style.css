@@ -49,7 +49,7 @@ nav a{
   line-height:60px;
   text-align:center;
   color:darkred;
-  text-decoration:none
+  text-decoration:none;
   background-image:url(../images/gold.png);
 }
 nav a:hover{
@@ -83,7 +83,7 @@ margin-top:20px;
 margin-bottom:20px;
 font-size:20px;
 line-height:70px;
-text-align:center:
+text-align:center;
 color:darkred;
 background-image:url(../images/frame.png);
 float:left;
@@ -99,7 +99,7 @@ clear:both;
 margin-right:20px;
 float:left;
 }
-#рісup_p{
+#picup_p{
 width:440px;
 height:280px;
 padding:10px;
